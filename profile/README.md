@@ -78,7 +78,7 @@ Stars e forks ajudam outras pessoas a achar. Se a ferramenta te serviu, deixa um
 
 IA para Donos — comunidade pra donos de pequenos negócios que querem IA no dia a dia, sem virar técnico.
 
-→ [link da comunidade](#) *(placeholder — trocar pelo link oficial)*
+→ [iaparadonos.com](https://www.iaparadonos.com/)
 
 ### Licença
 
@@ -160,7 +160,7 @@ Stars and forks help others find the tools. If one helped you, leave a star. Tha
 
 IA para Donos — a community for small-business owners who want AI in daily work, without becoming technical.
 
-→ [community link](#) *(placeholder — replace with the official link)*
+→ [iaparadonos.com](https://www.iaparadonos.com/)
 
 ### License
 
