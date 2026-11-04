@@ -30,10 +30,12 @@ Toda ferramenta que entra aqui segue estas regras:
 - **README em PT-BR** simples — se um leigo não entende, a gente reescreve.
 - **Instalação em um comando** ou via Docker. Sem ritual de 40 passos.
 - **Roda na máquina do membro.** Dados ficam locais. Nada vai pra terceiro sem você optar.
+  - *Exceção declarada — CRM do Dono:* a demo guarda tudo no navegador; em produção os dados ficam no **seu** projeto Supabase (serviço de terceiro que você mesmo cria e controla). Se você colocar uma chave de IA, as conversas processadas pelos agentes vão para o provedor dessa chave.
 - **IA usa a chave do membro.** Você cola a sua. A gente não segura nem cobra uso.
 - **Licença clara**, `CHANGELOG`, versões com tag, e **issues abertas** pra feedback.
 - **Ferramentas de WhatsApp** são de leitura (read-only), com limite de taxa, e avisam com clareza o risco de banimento e as obrigações de LGPD.
   - *Exceção:* ferramentas podem integrar com o **WPP Engine** (produto de WhatsApp do João) como provedor padrão — ainda assim, o uso fica sob sua responsabilidade e com os avisos de risco.
+  - *Exceção declarada — CRM do Dono:* além de ler, ele pode **enviar** mensagens pelo WhatsApp (agentes de IA, com limites de intervalo e entrega ao humano em preço e fechamento). Os limites e riscos estão no README dele.
 
 ### Projetos
 
@@ -110,10 +112,12 @@ Every tool here follows these rules:
 - **README in plain PT-BR** — if a non-technical person can’t follow it, we rewrite it.
 - **Install in one command** or via Docker. No 40-step ritual.
 - **Runs on the member’s machine.** Data stays local. Nothing goes to third parties without opt-in.
+  - *Declared exception — CRM do Dono:* the demo keeps everything in the browser; in production data lives in **your own** Supabase project (a third-party service you create and control). If you add an AI key, conversations processed by the agents go to that key’s provider.
 - **AI uses the member’s own key.** You paste yours. We don’t hold or bill usage.
 - **Clear license**, `CHANGELOG`, tagged versions, and **open issues** for feedback.
 - **WhatsApp tools** are read-only, rate-limited, and clearly warn about ban risk and LGPD duties.
   - *Exception:* tools may integrate with **WPP Engine** (João’s WhatsApp product) as the default provider — still under your responsibility, with the risk warnings.
+  - *Declared exception — CRM do Dono:* besides reading, it can **send** WhatsApp messages (AI agents, with interval limits and hand-off to a human on pricing and closing). Limits and risks are in its README.
 
 ### Projects
 
