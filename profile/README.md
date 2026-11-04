@@ -27,6 +27,7 @@ Se você programa o dia todo, também é bem-vindo. Mas o README de cada ferrame
 Toda ferramenta que entra aqui segue estas regras:
 
 - **Nome** no formato `Donos …` (ex.: Donos Contatos, Donos CRM Zap).
+  - *Exceção declarada:* o **CRM do Dono** mantém o nome que já ficou conhecido na comunidade.
 - **README em PT-BR** simples — se um leigo não entende, a gente reescreve.
 - **Instalação em um comando** ou via Docker. Sem ritual de 40 passos.
 - **Roda na máquina do membro.** Dados ficam locais. Nada vai pra terceiro sem você optar.
@@ -109,6 +110,7 @@ If you code all day, you’re welcome too. But every tool README is written in p
 Every tool here follows these rules:
 
 - **Name** in the `Donos …` line (e.g. Donos Contatos, Donos CRM Zap).
+  - *Declared exception:* **CRM do Dono** keeps the name already known in the community.
 - **README in plain PT-BR** — if a non-technical person can’t follow it, we rewrite it.
 - **Install in one command** or via Docker. No 40-step ritual.
 - **Runs on the member’s machine.** Data stays local. Nothing goes to third parties without opt-in.
