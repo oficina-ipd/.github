@@ -39,11 +39,11 @@ Toda ferramenta que entra aqui segue estas regras:
 
 | Projeto | O que faz | Status |
 |---|---|---|
-| **CRM do Dono** | CRM instalável, com agentes de IA e WhatsApp via WPP Engine | Em breve |
+| [**CRM do Dono**](https://github.com/oficina-ipd/crm-do-dono-template) | CRM instalável, com agentes de IA e WhatsApp via WPP Engine | **Disponível (beta)** |
 | **Donos Contatos** | Extrai contatos de grupos de WhatsApp pra CSV/vCard, com tags e montagem de listas | Em breve |
 | **Donos CRM Zap** | CRM a partir das conversas de WhatsApp, com briefing por IA | Em breve |
 
-Nada disso está lançado ainda. Quando sair, o status muda aqui e no repositório do projeto.
+O **CRM do Dono** já está no ar como **beta**: o código e o guia de instalação estão no [repositório](https://github.com/oficina-ipd/crm-do-dono-template), e ele ainda está sendo validado com WhatsApp real — leia os avisos do README antes de usar. Os outros dois ainda não foram lançados; quando saírem, o status muda aqui e no repositório do projeto.
 
 ### Como instalar (visão geral)
 
@@ -119,11 +119,11 @@ Every tool here follows these rules:
 
 | Project | What it does | Status |
 |---|---|---|
-| **CRM do Dono** | Installable CRM with AI agents and WhatsApp via WPP Engine | Coming soon |
+| [**CRM do Dono**](https://github.com/oficina-ipd/crm-do-dono-template) | Installable CRM with AI agents and WhatsApp via WPP Engine | **Available (beta)** |
 | **Donos Contatos** | Extracts WhatsApp group contacts to CSV/vCard, with tags and list builder | Coming soon |
 | **Donos CRM Zap** | CRM from WhatsApp conversations, with AI briefing | Coming soon |
 
-None of these are released yet. When they ship, status updates here and in each project repo.
+**CRM do Dono** is live as a **beta**: code and install guide are in the [repository](https://github.com/oficina-ipd/crm-do-dono-template), and it is still being validated with real WhatsApp — read the README warnings before using it. The other two are not released yet; when they ship, status updates here and in each project repo.
 
 ### How to install (overview)
 
