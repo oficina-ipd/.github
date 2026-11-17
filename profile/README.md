@@ -43,6 +43,7 @@ Toda ferramenta que entra aqui segue estas regras:
 | Projeto | O que faz | Status |
 |---|---|---|
 | [**CRM do Dono**](https://github.com/oficina-ipd/crm-do-dono-template) | CRM instalável, com agentes de IA e WhatsApp via WPP Engine | **Disponível (beta)** |
+| [**Donos Prompts**](https://github.com/oficina-ipd/donos-prompts) | Prompts e skills prontos (OpenBot e outras IAs). Primeiro: **Caçador de Créditos de IA** | **Disponível (v0.1)** |
 | **Donos Contatos** | Extrai contatos de grupos de WhatsApp pra CSV/vCard, com tags e montagem de listas | Em breve |
 | **Donos CRM Zap** | CRM a partir das conversas de WhatsApp, com briefing por IA | Em breve |
 
@@ -126,6 +127,7 @@ Every tool here follows these rules:
 | Project | What it does | Status |
 |---|---|---|
 | [**CRM do Dono**](https://github.com/oficina-ipd/crm-do-dono-template) | Installable CRM with AI agents and WhatsApp via WPP Engine | **Available (beta)** |
+| [**Donos Prompts**](https://github.com/oficina-ipd/donos-prompts) | Ready-made prompts and skills (OpenBot and other AIs). First one: **AI Credits Hunter** | **Available (v0.1)** |
 | **Donos Contatos** | Extracts WhatsApp group contacts to CSV/vCard, with tags and list builder | Coming soon |
 | **Donos CRM Zap** | CRM from WhatsApp conversations, with AI briefing | Coming soon |
 
