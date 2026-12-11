@@ -28,10 +28,12 @@ Toda ferramenta que entra aqui segue estas regras:
 
 - **Nome** no formato `Donos …` (ex.: Donos Contatos, Donos CRM Zap).
   - *Exceção declarada:* o **CRM do Dono** mantém o nome que já ficou conhecido na comunidade.
+  - *Exceção declarada:* a **IPD Code Security** leva o nome da comunidade (IPD), porque é a revisão de código da própria comunidade.
 - **README em PT-BR** simples — se um leigo não entende, a gente reescreve.
 - **Instalação em um comando** ou via Docker. Sem ritual de 40 passos.
 - **Roda na máquina do membro.** Dados ficam locais. Nada vai pra terceiro sem você optar.
   - *Exceção declarada — CRM do Dono:* a demo guarda tudo no navegador; em produção os dados ficam no **seu** projeto Supabase (serviço de terceiro que você mesmo cria e controla). Se você colocar uma chave de IA, as conversas processadas pelos agentes vão para o provedor dessa chave.
+  - *Exceção declarada (IPD Code Security):* para revisar, o seu agente de IA envia o código ao provedor dele (Anthropic, OpenAI ou outro), como em qualquer conversa com código. A ICS não tem servidor: o relatório fica na pasta `.ics/` do seu projeto.
 - **IA usa a chave do membro.** Você cola a sua. A gente não segura nem cobra uso.
 - **Licença clara**, `CHANGELOG`, versões com tag, e **issues abertas** pra feedback.
 - **Ferramentas de WhatsApp** são de leitura (read-only), com limite de taxa, e avisam com clareza o risco de banimento e as obrigações de LGPD.
@@ -44,6 +46,7 @@ Toda ferramenta que entra aqui segue estas regras:
 |---|---|---|
 | [**CRM do Dono**](https://github.com/oficina-ipd/crm-do-dono-template) | CRM instalável, com agentes de IA e WhatsApp via WPP Engine | **Disponível (beta)** |
 | [**Donos Prompts**](https://github.com/oficina-ipd/donos-prompts) | Prompts e skills prontos (OpenBot e outras IAs). Primeiro: **Caçador de Créditos de IA** | **Disponível (v0.1)** |
+| [**IPD Code Security**](https://github.com/oficina-ipd/ipd-code-security) | Revisão de código em duas lentes: o bug que dá prejuízo e a brecha de ataque, com relatório em português para o dono | **Disponível (v0.1)** |
 | **Donos Contatos** | Extrai contatos de grupos de WhatsApp pra CSV/vCard, com tags e montagem de listas | Em breve |
 | **Donos CRM Zap** | CRM a partir das conversas de WhatsApp, com briefing por IA | Em breve |
 
@@ -112,10 +115,12 @@ Every tool here follows these rules:
 
 - **Name** in the `Donos …` line (e.g. Donos Contatos, Donos CRM Zap).
   - *Declared exception:* **CRM do Dono** keeps the name already known in the community.
+  - *Declared exception:* **IPD Code Security** carries the community’s name (IPD), because it is the community’s own code review.
 - **README in plain PT-BR** — if a non-technical person can’t follow it, we rewrite it.
 - **Install in one command** or via Docker. No 40-step ritual.
 - **Runs on the member’s machine.** Data stays local. Nothing goes to third parties without opt-in.
   - *Declared exception — CRM do Dono:* the demo keeps everything in the browser; in production data lives in **your own** Supabase project (a third-party service you create and control). If you add an AI key, conversations processed by the agents go to that key’s provider.
+  - *Declared exception (IPD Code Security):* to review code, your AI agent sends it to the agent’s provider (Anthropic, OpenAI or another), as in any chat about code. ICS has no server: the report stays in your project’s `.ics/` folder.
 - **AI uses the member’s own key.** You paste yours. We don’t hold or bill usage.
 - **Clear license**, `CHANGELOG`, tagged versions, and **open issues** for feedback.
 - **WhatsApp tools** are read-only, rate-limited, and clearly warn about ban risk and LGPD duties.
@@ -128,6 +133,7 @@ Every tool here follows these rules:
 |---|---|---|
 | [**CRM do Dono**](https://github.com/oficina-ipd/crm-do-dono-template) | Installable CRM with AI agents and WhatsApp via WPP Engine | **Available (beta)** |
 | [**Donos Prompts**](https://github.com/oficina-ipd/donos-prompts) | Ready-made prompts and skills (OpenBot and other AIs). First one: **AI Credits Hunter** | **Available (v0.1)** |
+| [**IPD Code Security**](https://github.com/oficina-ipd/ipd-code-security) | Two-lens code review: the bug that costs money and the security hole attackers use, with a report in Portuguese for the owner | **Available (v0.1)** |
 | **Donos Contatos** | Extracts WhatsApp group contacts to CSV/vCard, with tags and list builder | Coming soon |
 | **Donos CRM Zap** | CRM from WhatsApp conversations, with AI briefing | Coming soon |
 
